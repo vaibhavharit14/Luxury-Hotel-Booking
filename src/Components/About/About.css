@@ -1,0 +1,327 @@
+.about_wrapper {
+    display: flex;
+    flex-direction: row;
+}
+
+/* Section image styling */
+.about-img {
+    height: 90%;
+    width:90%;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+}
+
+.about-img img {
+    width: 100%;
+    height: 100%;
+}
+
+/* Content section styling */
+.about-content {
+    width:50%;
+    display: flex;
+    flex-direction: column;
+    padding: 50px 30px;
+    gap: 15px;
+    color: #1e1e1e;
+}
+
+.about-content p {
+    font-size: 18px;
+}
+
+/* Cards grid styling */
+.Cards {
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    gap: 30px;
+    margin-top: 50px;
+}
+
+.Cards p {
+    height: 100px;
+    width: 200px;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+    padding: 30px 0;
+    border: 1px solid #9d7e54;
+    border-radius: 25px;
+    font-size: 35px;
+    line-height: 30px;
+    text-align: center;
+    font-weight: 600;
+    background-color: rgba(157, 126, 84, 0.2);
+}
+
+.Cards p:nth-child(2) {
+    margin-top: 50px;
+}
+
+.Cards p span {
+    font-size: 15px;
+    display: block;
+    font-family: 'Poppins', sans-serif;
+}
+
+/* Responsive styles */
+@media screen and (max-width: 1040px) {
+    .about_wrapper {
+        flex-direction: column;
+        border-radius: 15px;
+    }
+    .about-img, .about-content {
+        flex: 1 1 100%;
+        width: 100%;
+    }
+    .about-img img {
+        width: 100%;
+        height: 80%;
+    }
+    .about-content {
+        padding: 25px 15px;
+    }
+    .Cards {
+        grid-template-columns: repeat(2, 1fr);
+    }
+}
+
+@media screen and (max-width: 600px) {
+    .about_wrapper {
+        border-radius: 10px;
+        padding: 5px;
+    }
+    .about-content, .about-img {
+        padding: 10px 5px;
+    }
+    .Cards {
+        grid-template-columns: repeat(1,1fr);
+        gap: 15px;
+    }
+    .Cards p {
+        height: auto;
+        width: 100%;
+        font-size: 28px;
+        padding: 20px 0;
+    }
+}
+.about_wrapper {
+    display: flex;
+    flex-direction: row;
+}
+
+/* Section image styling */
+.about-img {
+    height: 90%;
+    width:90%;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+}
+
+.about-img img {
+    width: 100%;
+    height: 100%;
+}
+
+/* Content section styling */
+.about-content {
+    width:50%;
+    display: flex;
+    flex-direction: column;
+    padding: 50px 30px;
+    gap: 15px;
+    color: #1e1e1e;
+}
+
+.about-content p {
+    font-size: 18px;
+}
+
+/* Cards grid styling */
+.Cards {
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    gap: 30px;
+    margin-top: 50px;
+}
+
+.Cards p {
+    height: 100px;
+    width: 200px;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+    padding: 30px 0;
+    border: 1px solid #9d7e54;
+    border-radius: 25px;
+    font-size: 35px;
+    line-height: 30px;
+    text-align: center;
+    font-weight: 600;
+    background-color: rgba(157, 126, 84, 0.2);
+}
+
+.Cards p:nth-child(2) {
+    margin-top: 50px;
+}
+
+.Cards p span {
+    font-size: 15px;
+    display: block;
+    font-family: 'Poppins', sans-serif;
+}
+
+/* Responsive styles */
+@media screen and (max-width: 1040px) {
+    .about_wrapper {
+        flex-direction: column;
+        border-radius: 15px;
+    }
+    .about-img, .about-content {
+        flex: 1 1 100%;
+        width: 100%;
+    }
+    .about-img img {
+        width: 100%;
+        height: 80%;
+    }
+    .about-content {
+        padding: 25px 15px;
+    }
+    .Cards {
+        grid-template-columns: repeat(2, 1fr);
+    }
+}
+
+@media screen and (max-width: 600px) {
+    .about_wrapper {
+        border-radius: 10px;
+        padding: 5px;
+    }
+    .about-content, .about-img {
+        padding: 10px 5px;
+    }
+    .Cards {
+        grid-template-columns: repeat(1,1fr);
+        gap: 15px;
+    }
+    .Cards p {
+        height: auto;
+        width: 100%;
+        font-size: 28px;
+        padding: 20px 0;
+    }
+}
+.about_wrapper {
+    display: flex;
+    flex-direction: row;
+}
+
+/* Section image styling */
+.about-img {
+    height: 90%;
+    width:90%;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+}
+
+.about-img img {
+    width: 100%;
+    height: 100%;
+}
+
+/* Content section styling */
+.about-content {
+    width:50%;
+    display: flex;
+    flex-direction: column;
+    padding: 50px 30px;
+    gap: 15px;
+    color: #1e1e1e;
+}
+
+.about-content p {
+    font-size: 18px;
+}
+
+/* Cards grid styling */
+.Cards {
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    gap: 30px;
+    margin-top: 50px;
+}
+
+.Cards p {
+    height: 100px;
+    width: 200px;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+    padding: 30px 0;
+    border: 1px solid #9d7e54;
+    border-radius: 25px;
+    font-size: 35px;
+    line-height: 30px;
+    text-align: center;
+    font-weight: 600;
+    background-color: rgba(157, 126, 84, 0.2);
+}
+
+.Cards p:nth-child(2) {
+    margin-top: 50px;
+}
+
+.Cards p span {
+    font-size: 15px;
+    display: block;
+    font-family: 'Poppins', sans-serif;
+}
+
+/* Responsive styles */
+@media screen and (max-width: 1040px) {
+    .about_wrapper {
+        flex-direction: column;
+        border-radius: 15px;
+    }
+    .about-img, .about-content {
+        flex: 1 1 100%;
+        width: 100%;
+    }
+    .about-img img {
+        width: 100%;
+        height: 80%;
+    }
+    .about-content {
+        padding: 25px 15px;
+    }
+    .Cards {
+        grid-template-columns: repeat(2, 1fr);
+    }
+}
+
+@media screen and (max-width: 600px) {
+    .about_wrapper {
+        border-radius: 10px;
+        padding: 5px;
+    }
+    .about-content, .about-img {
+        padding: 10px 5px;
+    }
+    .Cards {
+        grid-template-columns: repeat(1,1fr);
+        gap: 15px;
+    }
+    .Cards p {
+        height: auto;
+        width: 100%;
+        font-size: 28px;
+        padding: 20px 0;
+    }
+}

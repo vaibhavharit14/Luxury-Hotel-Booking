@@ -1,0 +1,46 @@
+.swiper {
+  width: 100% !important;
+}
+
+.testimonials {
+  display: flex;
+  align-items: center;
+  gap: 40px;
+}
+
+.testimonials img {
+  width: 200px;
+  border-top-left-radius: 100px;
+  /* Duplicate property removed */
+  border-top-right-radius: 100px; /* Added for symmetry */
+  border-bottom-right-radius: 15px;
+  border-bottom-left-radius: 15px;
+}
+
+.contente {
+  padding: 10px;
+  display: flex;
+  flex-direction: column;
+  gap: 15px;
+}
+
+.contente h3 {
+  display: block;
+  font-size: 15px;
+  font-family: 'Poppins', sans-serif; /* Added fallback font */
+  font-weight: 300;
+}
+
+.contente p {
+  padding: 20px;
+  border: 1px solid rgba(131, 131, 131, 0.2);
+  border-radius: 30px;
+}
+
+/* ✅ Fixed media query syntax */
+@media screen and (max-width: 768px) {
+  .testimonials {
+    flex-direction: column;
+    align-items: flex-start;
+  }
+}
